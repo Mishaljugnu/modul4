@@ -1,0 +1,32 @@
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+env/
+.env
+.ipynb_checkpoints/
+
+# Model/data/runtime artifacts
+*.safetensors
+*.pt
+*.pth
+*.ckpt
+models/
+checkpoints/
+outputs/
+runs/
+wandb/
+hf_cache/
+.cache/
+
+# Generated media
+*.mp4
+*.wav
+*.webm
+
+# OS/editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
